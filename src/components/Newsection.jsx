@@ -1,14 +1,24 @@
-import React from 'react'
+import React, { useState } from 'react'
+
+
 
 const Newsection = () => {
-    let myName = "victor wonder";
+    // let myName = "victor wonder";
     let myProfession = "Software Engineer";
-    let myAge = 30;
+    // let myAge = 30;
+
+    const [myAge, setmyAge] = useState(25)
+    const [myName, setmyName] = useState(pounds)
+
+
+    
 
     const increaseAge = () =>{
-        myAge++
-        console.log(`i am ${myAge} today`);
-        document.getElementById("show2").innerHTML = `my age is now ${myAge}`;
+        console.log(myAge,myName);
+        
+        // myAge++
+        // console.log(`i am ${myAge} today`);
+        // document.getElementById("show2").innerHTML = `my age is now ${myAge}`;
         
     }
 
@@ -27,6 +37,7 @@ const Newsection = () => {
             <button onClick={()=>increaseAge()} className='btn btn-outline-secondary w-25 mx-auto'>age</button>
             <div id="show"></div>
             <div id="show2"></div>
+            <p>{Math.random()}</p>
         </div>
     )
 }
